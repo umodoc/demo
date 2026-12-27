@@ -88,7 +88,7 @@ const options = ref({
   },
   templates,
   cdnUrl: 'https://cdn.umodoc.com',
-  shareUrl: 'https://www.umodoc.com',
+  shareUrl: 'https://umodoc.com',
   file: {
     // allowedMimeTypes: [
     //   'application/pdf',
@@ -112,7 +112,7 @@ const options = ref({
     { id: 'Sherman Xu', label: 'xuzhenjun130' },
     { id: 'testuser', label: tr('测试用户', 'Test User') },
   ],
-  // https://dev.umodoc.com/cn/docs/options/extensions#disableextensions
+  // https://dev.umodoc.com/products/cn/options/extensions#disableextensions
   disableExtensions: [],
   async onSave(content, page, document) {
     // 将文档和评论线程保存到 localStorage
